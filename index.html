@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Stefany Ronquillo">
+    <meta name="description" content="Portafolio web personal de Stefany Ronquillo">
+    <link rel="shortcut icon" href="Logo.png" type="image/x-icon"/>    <!--icono de la pagina -->
+    <title>Portafolio de Stefany</title>
+</head>
+
+<body>
+
+    
+    <header>
+        <h1>Stefany Mayerly Ronquillo Ledesma</h1>
+        <p>Estudiante de Sistemas de Información | Organizada, curiosa y perseverante</p>
+
+        
+        <img src="Stefany.jpg" alt="Foto de Stefany" width="200">
+    </header>
+
+    
+    <nav>
+        <h2>Menú de navegación</h2>
+        <ul>
+            <li><a href="#sobremi">Sobre mí</a></li>
+            <li><a href="#intereses">Intereses</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#formulario">Formulario</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+       
+        <section id="sobremi">
+            <h2>Sobre mí</h2>
+            <p>
+                Hola, soy <strong>Stefany Ronquillo</strong>.  
+                Actualmente estudio <mark>Sistemas de Información en la Universidad Técnica de Babahoyo</mark>.  
+                Me considero una persona <strong>responsable</strong> y con ganas de aprender.
+                <u>Me gusta ir a mi ritmo</u> y mantener las cosas <mark>simples</mark>.
+
+            </p>
+        </section>
+
+    
+        <section id="intereses">
+            <h2>Mis intereses</h2>
+            <ul>
+                <li>Leer</li>
+                <li>Escuchar música</li>
+                <li>Aprender cosas nuevas</li>
+            </ul>
+        </section>
+
+      
+        <section id="habilidades">
+            <h2>Tabla de habilidades</h2>
+
+            <table border="2">
+                <thead>
+                    <tr>
+                        <th>Habilidad</th>
+                        <th>Nivel</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr><td>HTML5</td><td>Bajo</td></tr>
+                    <tr><td>Organización</td><td>Básico</td></tr>
+                    <tr><td>Perseverancia</td><td>Alto</td></tr>
+                </tbody>
+
+                <tfoot>
+                    <tr><td>Total de habilidades</td><td>3</td></tr>
+                </tfoot>
+            </table>
+        </section>
+
+       
+        <section id="multimedia">
+            <h2>Mi presentación en audio</h2>
+
+         
+            <audio controls>
+                <source src="Stefany.mp3" type="audio/mp3">
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+        </section>
+
+        
+        <section id="formulario">
+            <h2>Formulario de contacto</h2>
+
+            <form action="#" method="post">
+
+            
+                <label for="nombre"><strong>Nombre:</strong></label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                
+                <label for="correo"><strong>Correo:</strong></label><br>
+                <input type="email" id="correo" name="correo" required><br><br>
+
+              
+                <label for="edad"><strong>Edad:</strong></label><br>
+                <input type="number" id="edad" name="edad" min="17" required><br><br>
+
+                
+                <p><strong>Género:</strong></p>
+                <input type="radio" name="genero" value="Femenino"> Femenino <br>
+                <input type="radio" name="genero" value="Masculino"> Masculino <br>
+                <input type="radio" name="genero" value="Otro"> Otro <br><br>
+
+               
+                <p><strong>Intereses:</strong></p>
+                <input type="checkbox" name="int1" value="Diseño"> Diseño digital <br>
+                <input type="checkbox" name="int2" value="IA"> Inteligencia Artificial <br>
+                <input type="checkbox" name="int3" value="Música"> Música <br>
+                <input type="checkbox" name="int4" value="Presentaciones"> Presentaciones <br><br>
+
+               
+                <label><strong>Comentarios:</strong></label><br>
+                <textarea cols="40" rows="8" required></textarea><br><br>
+
+                <input type="button" value="Enviar">
+            </form>
+        </section>
+
+    </main>
+
+
+    <footer>
+    
+       <cite class="author">Stefany Ronquillo</cite><br>    <!--autor -->
+
+
+        <a href="https://www.instagram.com/sttef.rl/" target="_blank">Instagram</a><br>
+        <a href="https://www.facebook.com/stefany.ronquillo.39" target="_blank">Facebook</a><br>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ronquillostefany6@gmail.com" target="_blank">Correo</a><br>
+
+        © 2025. Todos los derechos reservados
+
+    </footer>
+
+</body>
+
+</html>
